@@ -1,8 +1,8 @@
 class Mycli < Formula
   desc "CLI tool for defining, publishing, and running shell-based command specs"
   homepage "https://mycli.sh"
-  url "https://github.com/mycli-sh/mycli/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "56809fe046a5261f28b8c6520c4d81b11a628ec4bdc349913628f1a43bfbd47c"
+  url "https://github.com/mycli-sh/mycli/archive/refs/tags/v0.2.2.tar.gz"
+  sha256 "1788af2f4a0a01150bcf11130330e9e8ecc46874dde8de400e8b799eed4e2731"
   license "MIT"
 
   depends_on "go" => :build
